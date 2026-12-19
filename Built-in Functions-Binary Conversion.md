@@ -10,8 +10,13 @@ To write a Python program to convert the number **16** into its **binary represe
 
 ## 🧾 Program
 
-Add Code Here
+a=int(input())
+
+print(bin(a))
+
 
 ## Output
+<img width="847" height="470" alt="image" src="https://github.com/user-attachments/assets/cfe5e473-44dd-4954-a52a-077185c2f332" />
 
 ## Result
+Thus the python program to convert the numbers into its binar representation is executed successfully.
