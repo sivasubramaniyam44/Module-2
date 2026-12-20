@@ -27,8 +27,16 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 ---
 
 ## 🧪 Program
-n=int(input()) for i in range(n): print(" " * (n-i-1),end="") num = 1 for j in range (i+1): print(num,end=" ") num=num*(i-j)//(j+1) print()
-
+```
+n=int(input())
+for i in range(n): 
+   print(" " * (n-i-1),end="") 
+   num = 1 
+   for j in range (i+1): 
+      print(num,end=" ") 
+      num=num*(i-j)//(j+1) 
+      print()
+```
 ## Sample Output
 <img width="432" height="447" alt="image" src="https://github.com/user-attachments/assets/9d3e2c73-2ebf-4dfa-ad6c-d631f62cdfc1" />
 
