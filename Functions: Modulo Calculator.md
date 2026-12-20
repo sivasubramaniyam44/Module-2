@@ -12,8 +12,19 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+def result(a,b):
+
+    return a%b
+    
+a=int(input())
+
+b=int(input())
+
+print(result(a,b))
+
 
 ## Output
+<img width="701" height="272" alt="image" src="https://github.com/user-attachments/assets/cb469e87-adcd-4636-ab58-86d96cf35df6" />
 
 ## Result
+Thus the Python program to find the modulos of 2 numbers using function is executed successfully.
