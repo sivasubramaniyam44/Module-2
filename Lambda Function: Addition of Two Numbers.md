@@ -9,8 +9,10 @@ To write a Python program that defines a **lambda function** which takes two arg
 3. Call the function with the user inputs and print the result.
 
 ## 🧾 Program
-Add code here
+a=int(input()) b=int(input()) f=lambda a,b:a+b print(f(a,b))
 
 ## Output
+<img width="781" height="369" alt="image" src="https://github.com/user-attachments/assets/39dcea50-50b2-4096-bc9b-8ca34b2aec6d" />
 
 ## Result
+Thus the python program to add to numbers id done and verified
